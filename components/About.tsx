@@ -17,10 +17,10 @@ export default function About() {
         >
           <div className="overflow-hidden rounded-[2rem]">
             <img
-              src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=85"
-              alt="Students at school"
-              className="h-[500px] w-full object-cover"
-            />
+  src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=85"
+  alt="Students learning at school"
+  className="h-[500px] w-full object-cover"
+/>
           </div>
 
           <div className="absolute -bottom-7 right-4 rounded-2xl bg-[#e9b949] p-6 shadow-xl md:right-[-20px]">
