@@ -8,6 +8,7 @@ import {
   MessageCircle,
   ArrowRight,
 } from "lucide-react";
+import { FaFacebookF, FaInstagram } from "react-icons/fa";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -40,19 +41,51 @@ export default function Footer() {
             creativity and meaningful learning experiences.
           </p>
 
-          <div className="mt-6 flex gap-3">
+          {/* Social Links */}
+          <div className="mt-6 flex flex-wrap gap-3">
+
+            {/* Official Website */}
             <a
-              href="#"
-              aria-label="School website"
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 transition hover:-translate-y-1 hover:bg-[#e9b949] hover:text-[#12372a]"
+              href="https://excellenceinternationalschool.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Official Website"
+              title="Official Website"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 transition duration-300 hover:-translate-y-1 hover:bg-[#e9b949] hover:text-[#12372a]"
             >
               <Globe size={19} />
             </a>
 
+            {/* Facebook */}
+            <a
+              href="https://www.facebook.com/ExcllenceInternationalSchool/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              title="Facebook"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 transition duration-300 hover:-translate-y-1 hover:bg-[#e9b949] hover:text-[#12372a]"
+            >
+              <FaFacebookF size={18} />
+            </a>
+
+            {/* Instagram */}
+            <a
+              href="https://www.instagram.com/popular/excellence-international-school/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              title="Instagram"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 transition duration-300 hover:-translate-y-1 hover:bg-[#e9b949] hover:text-[#12372a]"
+            >
+              <FaInstagram size={19} />
+            </a>
+
+            {/* Contact */}
             <Link
               href="/contact"
-              aria-label="Contact school"
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 transition hover:-translate-y-1 hover:bg-[#e9b949] hover:text-[#12372a]"
+              aria-label="Contact School"
+              title="Contact School"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 transition duration-300 hover:-translate-y-1 hover:bg-[#e9b949] hover:text-[#12372a]"
             >
               <MessageCircle size={19} />
             </Link>
@@ -76,11 +109,11 @@ export default function Footer() {
               <Link
                 key={name}
                 href={href}
-                className="group flex items-center gap-2 text-sm text-white/60 hover:text-[#e9b949]"
+                className="group flex items-center gap-2 text-sm text-white/60 transition hover:text-[#e9b949]"
               >
                 <ArrowRight
                   size={14}
-                  className="transition-transform group-hover:translate-x-1"
+                  className="transition-transform duration-300 group-hover:translate-x-1"
                 />
 
                 {name}
@@ -98,35 +131,35 @@ export default function Footer() {
           <div className="flex flex-col gap-4 text-sm text-white/60">
             <Link
               href="/academics"
-              className="hover:text-[#e9b949]"
+              className="transition hover:text-[#e9b949]"
             >
               Pre-Primary
             </Link>
 
             <Link
               href="/academics"
-              className="hover:text-[#e9b949]"
+              className="transition hover:text-[#e9b949]"
             >
               Primary School
             </Link>
 
             <Link
               href="/academics"
-              className="hover:text-[#e9b949]"
+              className="transition hover:text-[#e9b949]"
             >
               Middle School
             </Link>
 
             <Link
               href="/admissions"
-              className="hover:text-[#e9b949]"
+              className="transition hover:text-[#e9b949]"
             >
               Admission Process
             </Link>
           </div>
         </div>
 
-        {/* Contact */}
+        {/* Contact Details */}
         <div>
           <h3 className="mb-6 text-lg font-bold text-white">
             Get In Touch
@@ -134,6 +167,7 @@ export default function Footer() {
 
           <div className="space-y-5">
 
+            {/* Address */}
             <div className="flex gap-3">
               <MapPin
                 size={20}
@@ -146,11 +180,13 @@ export default function Footer() {
                 </p>
 
                 <p className="mt-1 text-sm leading-6 text-white/60">
-                  Aligarh, Uttar Pradesh, India
+                  Ramghat Road, Aligarh 202001,
+                  Uttar Pradesh, India
                 </p>
               </div>
             </div>
 
+            {/* Phone */}
             <div className="flex gap-3">
               <Phone
                 size={19}
@@ -162,26 +198,33 @@ export default function Footer() {
                   Call Us
                 </p>
 
-                <p className="mt-1 text-sm text-white/60">
-                  Contact School Office
-                </p>
+                <a
+                  href="tel:+917055582117"
+                  className="mt-1 block text-sm text-white/60 transition hover:text-[#e9b949]"
+                >
+                  +91 70555 82117
+                </a>
               </div>
             </div>
 
+            {/* Email */}
             <div className="flex gap-3">
               <Mail
                 size={19}
                 className="mt-1 shrink-0 text-[#e9b949]"
               />
 
-              <div>
+              <div className="min-w-0">
                 <p className="text-sm font-semibold text-white">
                   Email Us
                 </p>
 
-                <p className="mt-1 text-sm text-white/60">
-                  School Administration
-                </p>
+                <a
+                  href="mailto:info@excellenceinternationalschool.com"
+                  className="mt-1 block break-all text-sm text-white/60 transition hover:text-[#e9b949]"
+                >
+                  info@excellenceinternationalschool.com
+                </a>
               </div>
             </div>
 
@@ -197,21 +240,9 @@ export default function Footer() {
             © {currentYear} Excellence International School. All rights reserved.
           </p>
 
-          <div className="flex gap-6">
-            <Link
-              href="/"
-              className="transition hover:text-white"
-            >
-              Privacy Policy
-            </Link>
-
-            <Link
-              href="/"
-              className="transition hover:text-white"
-            >
-              Terms
-            </Link>
-          </div>
+          <p>
+            Redesigned for Dettroin Internship Assessment
+          </p>
 
         </div>
       </div>
