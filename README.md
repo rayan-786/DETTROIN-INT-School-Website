@@ -14,7 +14,7 @@ The goal of this project is to improve the original website's UI/UX, responsiven
 - **GitHub Username:** rayan-786
 - **Selected Website:** Excellence International School
 - **Original Website:** https://excellenceinternationalschool.com/
-- **Live Demo:** Will be added after deployment
+- **Live Demo:** https://dettroin-int-rayan-website.vercel.app/
 
 ---
 
