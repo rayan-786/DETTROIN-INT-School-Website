@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 Excellence International School — Website Redesign
 
-## Getting Started
+A modern, responsive, and user-friendly redesign of the **Excellence International School** website, developed as part of the **Dettroin Full Stack Developer Internship — Website Redesign Challenge**.
 
-First, run the development server:
+The goal of this project is to improve the original website's UI/UX, responsiveness, navigation, accessibility, visual hierarchy, and overall user experience while preserving the school's core purpose and content.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 👨‍💻 Candidate Details
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Full Name:** Rayan Ahmad
+- **Intern ID:** Not Provided
+- **Email:** rayanahmad7800@gmail.com
+- **GitHub Username:** rayan-786
+- **Selected Website:** Excellence International School
+- **Original Website:** https://excellenceinternationalschool.com/
+- **Live Demo:** Will be added after deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🚀 Technologies Used
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js
+- React.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- React Hook Form
+- Zod
+- Zustand
+- Lucide React
+- React Icons
+- Sonner
+- Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ✨ Key Improvements
 
-## Deploy on Vercel
+The original school website was redesigned with a focus on modern design and usability.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### UI/UX
+- Modern and professional visual design
+- Consistent color palette and typography
+- Improved visual hierarchy
+- Cleaner spacing and layouts
+- Interactive hover effects
+- Smooth animations and transitions
+- Clear call-to-action sections
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Responsive Design
+- Fully responsive layout
+- Mobile-friendly navigation
+- Optimized tablet experience
+- Desktop and large-screen support
+- Responsive grids and typography
+
+### Navigation
+- Modern sticky navigation bar
+- Mobile hamburger menu
+- Clear page structure
+- Improved navigation between important sections
+
+### Pages
+
+The redesigned website includes:
+
+- Home
+- About Us
+- Academics
+- Admissions
+- Gallery
+- Contact
+
+### Forms & Validation
+- Contact form
+- React Hook Form integration
+- Zod schema validation
+- User-friendly validation messages
+- Toast notifications
+
+### Performance
+- Next.js architecture
+- Reusable React components
+- Optimized responsive layouts
+- Clean component structure
+- Production-ready build
+
+---
+
+## 📁 Project Structure
+
+```text
+app/
+├── about/
+├── academics/
+├── admissions/
+├── contact/
+├── gallery/
+├── globals.css
+├── layout.tsx
+└── page.tsx
+
+components/
+├── About.tsx
+├── Academics.tsx
+├── CTA.tsx
+├── Facilities.tsx
+├── Footer.tsx
+├── Gallery.tsx
+├── Hero.tsx
+├── Navbar.tsx
+├── Stats.tsx
+└── Testimonials.tsx
